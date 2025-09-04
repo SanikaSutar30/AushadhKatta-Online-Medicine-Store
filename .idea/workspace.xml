@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9543c20f-f5a4-4268-95c3-7bbbc09bc00c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Aushadh_Katta.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/AboutPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ConsultationPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ContactPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Doctor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/DoctorPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/FeedbackPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/HealthTips.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Landing.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/LoginScreen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/OfferPage.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/RoundPanel.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ShopByBrand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ShopByCategory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/SignUp.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="2xLN0PeaVWqVIwDdFmIS2uCm8zj" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.AboutPage.executor": "Run",
+    "Application.ChatbotPopupFAQ.executor": "Run",
+    "Application.ConsultationPage.executor": "Run",
+    "Application.ContactPage.executor": "Run",
+    "Application.Doctor.executor": "Run",
+    "Application.DoctorPage.executor": "Run",
+    "Application.FeedbackPage.executor": "Run",
+    "Application.HealthTips (1).executor": "Run",
+    "Application.HealthTips.executor": "Run",
+    "Application.Landing.executor": "Run",
+    "Application.LoginScreen.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.OfferPage.executor": "Run",
+    "Application.SignUp.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "jdk.selected.JAVA_MODULE": "21",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/MediMart/Aushadh_Katta/images",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\MediMart\Aushadh_Katta\images" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.LoginScreen">
+    <configuration name="DoctorPage" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="DoctorPage" />
+      <module name="Aushadh_Katta" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Landing" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Landing" />
+      <module name="Aushadh_Katta" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LoginScreen" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="LoginScreen" />
+      <module name="Aushadh_Katta" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Main" />
+      <module name="Aushadh_Katta" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SignUp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="SignUp" />
+      <module name="Aushadh_Katta" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.LoginScreen" />
+        <item itemvalue="Application.SignUp" />
+        <item itemvalue="Application.Main" />
+        <item itemvalue="Application.Landing" />
+        <item itemvalue="Application.DoctorPage" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="9543c20f-f5a4-4268-95c3-7bbbc09bc00c" name="Changes" comment="" />
+      <created>1747713171916</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1747713171916</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/src/Doctor.java</url>
+          <line>426</line>
+          <properties class="Doctor" method="createDoctorCard">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
